@@ -4,7 +4,7 @@ juk
     huhu
       hihi
 
-    ```javascript
+```javascript
     var s = "JavaScript syntax highlighting";
     alert(s);
-    ```
+```
